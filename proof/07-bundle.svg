@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="290" viewBox="0 0 840 290" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="840" height="290" fill="#ffffff"/>
+  <rect x="34" y="138" width="652" height="44" rx="4" fill="#f4f4f4" stroke="#000" stroke-width="1.2"/>
+  <line x1="343" y1="138" x2="343" y2="182" stroke="#000" stroke-width="1.2"/>
+  <rect x="40" y="147" width="62" height="26" rx="2" fill="#eee" stroke="#888" stroke-width="1"/>
+  <text x="71.0" y="165" text-anchor="middle" font-size="11">前の部分</text>
+  <circle cx="125.0" cy="160" r="9" fill="#000"/>
+  <circle cx="159.0" cy="160" r="9" fill="#000"/>
+  <circle cx="193.0" cy="160" r="9" fill="#bbb"/>
+  <text x="227.0" y="165" text-anchor="middle" fill="#888">…</text>
+  <rect x="247" y="147" width="96" height="26" rx="2" fill="#eee" stroke="#888" stroke-width="1"/>
+  <text x="274.6" y="165" text-anchor="middle" font-size="11">l′ の像</text>
+  <rect x="346" y="147" width="62" height="26" rx="2" fill="#eee" stroke="#888" stroke-width="1"/>
+  <text x="377.0" y="165" text-anchor="middle" font-size="11">前の部分</text>
+  <circle cx="431.0" cy="160" r="9" fill="#000"/>
+  <circle cx="465.0" cy="160" r="9" fill="#000"/>
+  <circle cx="499.0" cy="160" r="9" fill="#bbb"/>
+  <text x="533.0" y="165" text-anchor="middle" fill="#888">…</text>
+  <rect x="553" y="147" width="96" height="26" rx="2" fill="#eee" stroke="#888" stroke-width="1"/>
+  <text x="601.0" y="165" text-anchor="middle" font-size="11">m の像</text>
+  <circle cx="669.0" cy="160" r="9" fill="#000"/>
+  <text x="669.0" y="200" text-anchor="middle" font-size="12">新しい点</text>
+  <circle cx="322.20000000000005" cy="160" r="9" fill="#bbb"/>
+  <text x="322.2" y="200" text-anchor="middle" font-size="12">y′ = l′(y)</text>
+  <text x="125.0" y="200" text-anchor="middle" font-size="12">v</text>
+  <text x="159.0" y="200" text-anchor="middle" font-size="12">Q</text>
+  <text x="193.0" y="200" text-anchor="middle" font-size="12">予備</text>
+  <text x="465.0" y="200" text-anchor="middle" font-size="12">m(Q)</text>
+  <circle cx="465.0" cy="160" r="14" fill="none" stroke="#555" stroke-width="2"/>
+  <path d="M 40 112 L 40 104 L 338 104 L 338 112" fill="none" stroke="#000" stroke-width="1.5"/>
+  <path d="M 193.0 104 Q 353.0 20 459.0 137.3" fill="none" stroke="#000" stroke-width="1.5"/>
+  <polygon points="465.0,144.0 455.0,139.6 461.6,133.6" fill="#000"/>
+  <text x="470.0" y="30" font-size="13">橋：左のすべての点は、右の Q の写し m(Q) の下にある</text>
+  <text x="510.3" y="50" text-anchor="end" font-size="13">Down</text>
+  <text x="510.3" y="54" font-size="11">z</text>
+  <text x="516.7" y="50" font-size="13">(y′, m(Q))。Q は黒いので y′ ∈ m(Q)</text>
+  <text x="40.0" y="128" font-size="13">左：A（左に戻された写し l′ を含む）</text>
+  <text x="502.4" y="128" font-size="13">右：右に置かれた写し m</text>
+  <path d="M 74 174 Q 203.0 320 380.0 174.0" fill="none" stroke="#555" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="203.0" y="272" text-anchor="middle" font-size="13">支え：左右の前の部分が別名</text>
+  <text x="414.0" y="244" font-size="13">v の下の対象も別名（イデアル）</text>
+  <text x="414.0" y="264" font-size="13">そこでは l′ と m が一致する</text>
+</svg>

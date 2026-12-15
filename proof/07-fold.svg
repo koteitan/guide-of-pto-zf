@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="290" viewBox="0 0 840 290" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="840" height="290" fill="#ffffff"/>
+  <text x="40.0" y="40" font-size="13">しおり r =</text>
+  <text x="115.0" y="40" text-anchor="end" font-size="13">B</text>
+  <text x="115.0" y="44" font-size="11">τ(pₐ[t])</text>
+  <text x="250.0" y="40" font-size="13">現在のページ pₐ</text>
+  <rect x="60" y="60" width="140" height="40" rx="4" fill="#f4f4f4" stroke="#000" stroke-width="1.2"/>
+  <rect x="222" y="60" width="246" height="40" rx="4" fill="#f4f4f4" stroke="#000" stroke-width="1.2"/>
+  <circle cx="90" cy="80" r="9" fill="#bbb"/>
+  <circle cx="130" cy="80" r="9" fill="#bbb"/>
+  <circle cx="170" cy="80" r="9" fill="#bbb"/>
+  <circle cx="245" cy="80" r="9" fill="#bbb"/>
+  <circle cx="285" cy="80" r="9" fill="#bbb"/>
+  <circle cx="325" cy="80" r="9" fill="#bbb"/>
+  <circle cx="365" cy="80" r="9" fill="#bbb"/>
+  <circle cx="405" cy="80" r="9" fill="#bbb"/>
+  <circle cx="445" cy="80" r="9" fill="#bbb"/>
+  <circle cx="365" cy="80" r="14" fill="none" stroke="#555" stroke-width="2"/>
+  <circle cx="445" cy="80" r="14" fill="none" stroke="#555" stroke-width="2"/>
+  <text x="365.0" y="120" text-anchor="middle" font-size="13">鍵 i</text>
+  <text x="445.0" y="120" text-anchor="middle" font-size="13">印 t</text>
+  <line x1="130" y1="102" x2="130.0" y2="179.0" stroke="#000" stroke-width="1.5"/>
+  <polygon points="130.0,188.0 125.5,178.0 134.5,178.0" fill="#000"/>
+  <line x1="285" y1="102" x2="285.0" y2="179.0" stroke="#000" stroke-width="1.5"/>
+  <polygon points="285.0,188.0 280.5,178.0 289.5,178.0" fill="#000"/>
+  <text x="140.0" y="150" font-size="13">0 ずらし</text>
+  <text x="295.0" y="150" font-size="13">|r| ずらし</text>
+  <rect x="60" y="190" width="408" height="40" rx="4" fill="#f4f4f4" stroke="#000" stroke-width="1.2"/>
+  <line x1="211" y1="190" x2="211" y2="230" stroke="#000" stroke-width="1.2"/>
+  <circle cx="90" cy="210" r="9" fill="#bbb"/>
+  <circle cx="130" cy="210" r="9" fill="#bbb"/>
+  <circle cx="170" cy="210" r="9" fill="#bbb"/>
+  <circle cx="245" cy="210" r="9" fill="#bbb"/>
+  <circle cx="285" cy="210" r="9" fill="#bbb"/>
+  <circle cx="325" cy="210" r="9" fill="#bbb"/>
+  <circle cx="365" cy="210" r="9" fill="#bbb"/>
+  <circle cx="405" cy="210" r="9" fill="#bbb"/>
+  <circle cx="445" cy="210" r="9" fill="#bbb"/>
+  <text x="90.0" y="248" text-anchor="middle" font-size="11" fill="#555">0</text>
+  <text x="245.0" y="248" text-anchor="middle" font-size="11" fill="#555">|r|</text>
+  <text x="60.0" y="276" font-size="13">畳む手の結果のページ</text>
+  <text x="201.6" y="276" text-anchor="end" font-size="13">p</text>
+  <text x="201.6" y="280" font-size="11">b</text>
+  <text x="500.0" y="150" font-size="13">a →ₛ b は |r| ずらしの移動</text>
+  <text x="500.0" y="190" font-size="13">左：r を完全な残高で戻す</text>
+  <text x="521.1" y="210" text-anchor="end" font-size="13">　q</text>
+  <text x="521.1" y="214" font-size="11">p</text>
+  <text x="528.9" y="217" font-size="9">b</text>
+  <text x="539.6" y="210" font-size="13">=</text>
+  <text x="564.1" y="210" text-anchor="end" font-size="13">q</text>
+  <text x="564.1" y="214" font-size="11">r</text>
+  <text x="569.0" y="210" font-size="13">、ピンは r のピン</text>
+  <text x="500.0" y="240" font-size="13">右：pₐ を切り詰めて置く</text>
+  <text x="500.0" y="260" font-size="13">　上限は min(c − 1, κ)、c − 1 ≥ s</text>
+</svg>

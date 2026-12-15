@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="312" viewBox="0 0 720 312" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="720" height="312" fill="#ffffff" />
+  
+  <text x="20" y="24">Tₙ の一部（形は一例）</text><g stroke="#000" stroke-width="1.5">
+    <line x1="140" y1="60" x2="90" y2="140" />
+    <line x1="140" y1="60" x2="190" y2="140" />
+    <line x1="90" y1="140" x2="55" y2="220" />
+    <line x1="90" y1="140" x2="125" y2="220" />
+  </g>
+  <g fill="#fff" stroke="#000" stroke-width="1.5">
+    <circle cx="140" cy="60" r="6" /><circle cx="90" cy="140" r="6" /><circle cx="190" cy="140" r="6" />
+    <circle cx="55" cy="220" r="6" /><circle cx="125" cy="220" r="6" />
+  </g>
+  <text x="152" y="65">()</text>
+  <g font-size="12" fill="#555">
+    <text x="128" y="65" text-anchor="end">5</text>
+    <text x="78" y="145" text-anchor="end">3</text>
+    <text x="202" y="145">4</text>
+    <text x="55" y="242" text-anchor="middle">1</text>
+    <text x="125" y="242" text-anchor="middle">2</text>
+  </g>
+  <text x="63.4" y="272" text-anchor="end" font-size="13" fill="#555">数字：&lt;</text><text x="63.4" y="276" font-size="10" fill="#555">KB</text><text x="83" y="272" font-size="13" fill="#555">の小さい順</text><text x="20" y="292" font-size="13" fill="#555">延ばした列ほど小さい。兄弟は左が小さい。</text>
+  
+  <text x="339.3" y="24" text-anchor="end">(Tₙ, &lt;</text><text x="339.3" y="28" font-size="11">KB</text><text x="356" y="24">)</text><line x1="330" y1="232" x2="330" y2="50" stroke="#000" stroke-width="1.5" />
+  <polygon points="330,38 324,50 336,50" fill="#000" />
+  <g fill="#fff" stroke="#000" stroke-width="1.5">
+    <circle cx="330" cy="210" r="5" /><circle cx="330" cy="172" r="5" /><circle cx="330" cy="134" r="5" />
+    <circle cx="330" cy="96" r="5" /><circle cx="330" cy="58" r="5" />
+  </g>
+  <g font-size="12" fill="#555" text-anchor="end">
+    <text x="318" y="214">1</text><text x="318" y="176">2</text><text x="318" y="138">3</text>
+    <text x="318" y="100">4</text><text x="318" y="62">5</text>
+  </g>
+  
+  <text x="548.9" y="24" text-anchor="end">(D</text><text x="548.9" y="28" font-size="11">L</text><text x="555.5" y="24">, &lt;</text><text x="576.3" y="28" font-size="11">L</text><text x="582.9" y="24">)</text><line x1="560" y1="244" x2="560" y2="50" stroke="#000" stroke-width="1.5" />
+  <polygon points="560,38 554,50 566,50" fill="#000" />
+  <g fill="#fff" stroke="#888" stroke-width="1.5">
+    <circle cx="560" cy="230" r="4" /><circle cx="560" cy="190" r="4" /><circle cx="560" cy="130" r="4" />
+    <circle cx="560" cy="110" r="4" /><circle cx="560" cy="54" r="4" />
+  </g>
+  <g fill="#000">
+    <circle cx="560" cy="210" r="5" /><circle cx="560" cy="170" r="5" /><circle cx="560" cy="150" r="5" />
+    <circle cx="560" cy="90" r="5" /><circle cx="560" cy="72" r="5" />
+  </g>
+  
+  <g stroke="#555" stroke-width="1.2">
+    <line x1="338" y1="210" x2="542" y2="210" />
+    <line x1="338" y1="172" x2="542" y2="170" />
+    <line x1="338" y1="134" x2="542" y2="150" />
+    <line x1="338" y1="96" x2="542" y2="90" />
+    <line x1="338" y1="58" x2="542" y2="72" />
+  </g>
+  <g fill="#555">
+    <polygon points="552,210 541,205 541,215" />
+    <polygon points="552,170 541,165 541,175" />
+    <polygon points="552,150 541,145 541,155" />
+    <polygon points="552,90 541,85 541,95" />
+    <polygon points="552,72 541,67 541,77" />
+  </g>
+  <text x="445" y="124" text-anchor="middle" font-size="16">e</text>
+  
+  <text x="322.9" y="272" text-anchor="end" font-size="13">s &lt;</text><text x="322.9" y="276" font-size="10">KB</text><text x="342.5" y="272" font-size="13">t</text><text x="356.6" y="272" font-size="13">⟺ e(s)</text><text x="423.8" y="272" text-anchor="end" font-size="13">&lt;</text><text x="423.8" y="276" font-size="10">L</text><text x="434.1" y="272" font-size="13">e(t)：順序を保つ単射。上ほど大きい。</text><text x="300" y="292" font-size="13" fill="#555">白い点は e の像の外の</text><text x="449.8" y="292" text-anchor="end" font-size="13" fill="#555">D</text><text x="449.8" y="296" font-size="10" fill="#555">L</text><text x="460.1" y="292" font-size="13" fill="#555">の要素である（図は一例）。</text></svg>

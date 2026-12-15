@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="410" viewBox="0 0 840 410" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="840" height="410" fill="#ffffff"/>
+  <text x="24.0" y="26" font-weight="bold">定理 2：(a, ()) が勝ち ⇔</text>
+  <text x="236.7" y="26" text-anchor="end" font-weight="bold">otp(D</text>
+  <text x="236.7" y="30" font-size="11" font-weight="bold">L</text>
+  <text x="243.4" y="26" font-weight="bold">,</text>
+  <text x="264.5" y="26" text-anchor="end" font-weight="bold">&lt;</text>
+  <text x="264.5" y="30" font-size="11" font-weight="bold">L</text>
+  <text x="271.2" y="26" font-weight="bold">) ≤ rkₙ(a)</text>
+  <rect x="60" y="52" width="370" height="18" rx="0" fill="#eee" stroke="none" stroke-width="1.5"/>
+  <text x="200.4" y="65" text-anchor="end" font-size="13">otp(D</text>
+  <text x="200.4" y="69" font-size="11">L</text>
+  <text x="207.0" y="65" font-size="13">,</text>
+  <text x="226.2" y="65" text-anchor="end" font-size="13">&lt;</text>
+  <text x="226.2" y="69" font-size="11">L</text>
+  <text x="232.8" y="65" font-size="13">) がここなら勝ち</text>
+  <rect x="430" y="52" width="360" height="18" rx="0" fill="#fff" stroke="#888" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="610.0" y="65" text-anchor="middle" font-size="13" fill="#555">ここなら負け</text>
+  <line x1="60" y1="78" x2="791.0" y2="78.0" stroke="#000" stroke-width="1.5"/>
+  <polygon points="800.0,78.0 790.0,82.5 790.0,73.5" fill="#000"/>
+  <line x1="60" y1="72" x2="60" y2="84" stroke="#000" stroke-width="1.5"/>
+  <text x="60.0" y="100" text-anchor="middle" font-size="13">0</text>
+  <line x1="430" y1="72" x2="430" y2="84" stroke="#000" stroke-width="1.5"/>
+  <text x="430.0" y="100" text-anchor="middle" font-size="13">rkₙ(a)</text>
+  <line x1="20" y1="118" x2="820" y2="118" stroke="#bbb" stroke-width="1"/>
+  <text x="24.0" y="144" font-weight="bold">（⇐）Dots の側：cost(S) ≤ rkₙ(b) を保つ</text>
+  <text x="415.0" y="170" text-anchor="middle" font-size="13">b →ₙ c で rkₙ(c) をこの範囲にとる</text>
+  <rect x="230" y="182" width="370" height="16" rx="0" fill="#eee" stroke="#888" stroke-width="1"/>
+  <line x1="60" y1="212" x2="791.0" y2="212.0" stroke="#000" stroke-width="1.5"/>
+  <polygon points="800.0,212.0 790.0,216.5 790.0,207.5" fill="#000"/>
+  <line x1="60" y1="206" x2="60" y2="218" stroke="#000" stroke-width="1.5"/>
+  <text x="60.0" y="234" text-anchor="middle" font-size="13">0</text>
+  <line x1="230" y1="206" x2="230" y2="218" stroke="#000" stroke-width="1.5"/>
+  <text x="230.0" y="234" text-anchor="middle" font-size="13">pos(x)</text>
+  <line x1="420" y1="206" x2="420" y2="218" stroke="#000" stroke-width="1.5"/>
+  <text x="420.0" y="234" text-anchor="middle" font-size="13">cost(S)</text>
+  <line x1="600" y1="206" x2="600" y2="218" stroke="#000" stroke-width="1.5"/>
+  <text x="600.0" y="234" text-anchor="middle" font-size="13">rkₙ(b)</text>
+  <text x="415.0" y="258" text-anchor="middle" font-size="13">相手の応答 x は pos(x) &lt; cost(S)。新しい記録の費用 cost(x :: S) = pos(x) ≤ rkₙ(c)</text>
+  <line x1="20" y1="278" x2="820" y2="278" stroke="#bbb" stroke-width="1"/>
+  <text x="24.0" y="304" font-weight="bold">（⇒）相手：pos(x) = rkₙ(b) となる x を応答する</text>
+  <rect x="230.0" y="320.0" width="40" height="28" rx="4" fill="#f4f4f4" stroke="#000" stroke-width="1.5"/>
+  <text x="250.0" y="339" text-anchor="middle">c</text>
+  <rect x="410.0" y="320.0" width="40" height="28" rx="4" fill="#f4f4f4" stroke="#000" stroke-width="1.5"/>
+  <text x="430.0" y="339" text-anchor="middle">b</text>
+  <line x1="408" y1="334" x2="281.0" y2="334.0" stroke="#000" stroke-width="1.5"/>
+  <polygon points="272.0,334.0 282.0,329.5 282.0,338.5" fill="#000"/>
+  <text x="340.0" y="326" text-anchor="middle" font-size="13">b →ₙ⁺ c</text>
+  <line x1="250" y1="348" x2="250" y2="378" stroke="#555" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="430" y1="348" x2="430" y2="378" stroke="#555" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="60" y1="378" x2="791.0" y2="378.0" stroke="#000" stroke-width="1.5"/>
+  <polygon points="800.0,378.0 790.0,382.5 790.0,373.5" fill="#000"/>
+  <line x1="60" y1="372" x2="60" y2="384" stroke="#000" stroke-width="1.5"/>
+  <text x="60.0" y="400" text-anchor="middle" font-size="13">0</text>
+  <circle cx="250" cy="378" r="5" fill="#000"/>
+  <circle cx="430" cy="378" r="5" fill="#000"/>
+  <circle cx="580" cy="378" r="5" fill="#000"/>
+  <circle cx="650" cy="378" r="5" fill="#000"/>
+  <text x="250.0" y="400" text-anchor="middle" font-size="13">x′：pos(x′) = rkₙ(c)</text>
+  <text x="448.0" y="400" text-anchor="middle" font-size="13">x：pos(x) = rkₙ(b)</text>
+  <text x="615.0" y="400" text-anchor="middle" font-size="13">S の要素 y</text>
+  <line x1="760" y1="372" x2="760" y2="384" stroke="#000" stroke-width="1.5"/>
+  <text x="761.3" y="400" text-anchor="end" font-size="13">otp(D</text>
+  <text x="761.3" y="404" font-size="11">L</text>
+  <text x="767.9" y="400" font-size="13">,</text>
+  <text x="787.2" y="400" text-anchor="end" font-size="13">&lt;</text>
+  <text x="787.2" y="404" font-size="11">L</text>
+  <text x="793.8" y="400" font-size="13">)</text>
+  <text x="495.6" y="352" font-size="13" fill="#555">x′</text>
+  <text x="531.6" y="352" text-anchor="end" font-size="13" fill="#555">&lt;</text>
+  <text x="531.6" y="356" font-size="11" fill="#555">L</text>
+  <text x="542.5" y="352" font-size="13" fill="#555">x</text>
+  <text x="565.6" y="352" text-anchor="end" font-size="13" fill="#555">&lt;</text>
+  <text x="565.6" y="356" font-size="11" fill="#555">L</text>
+  <text x="576.5" y="352" font-size="13" fill="#555">y</text>
+</svg>

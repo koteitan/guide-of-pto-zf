@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="348" viewBox="0 0 860 348" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="860" height="348" fill="#ffffff" />
+  <text x="20" y="24">(Fₘ,</text><text x="63.8" y="24" text-anchor="end">&lt;</text><text x="63.8" y="28" font-size="11">KB</text><text x="80.6" y="24">)</text><text x="743.8" y="24" text-anchor="end" font-size="13" fill="#555">最初の項が違う列は、最初の項の大小で &lt;</text><text x="743.8" y="28" font-size="10" fill="#555">KB</text><text x="763.3" y="24" font-size="13" fill="#555">の順が決まる</text><g stroke="#000" stroke-width="1.5">
+    <line x1="380" y1="56" x2="112" y2="104" />
+    <line x1="380" y1="56" x2="237" y2="104" />
+    <line x1="380" y1="56" x2="460" y2="104" />
+  </g>
+  <line x1="380" y1="56" x2="590" y2="104" stroke="#bbb" stroke-width="1.5" />
+  <line x1="380" y1="56" x2="680" y2="100" stroke="#bbb" stroke-width="1.5" stroke-dasharray="5 4" />
+  
+  <g fill="#f4f4f4" stroke="#555">
+    <polygon points="112,118 57,210 167,210" />
+    <polygon points="237,118 182,210 292,210" />
+    <polygon points="460,118 405,210 515,210" />
+  </g>
+  <polygon points="590,118 535,210 645,210" fill="#fff" stroke="#bbb" />
+  <text x="352" y="170" text-anchor="middle" fill="#555">…</text>
+  <text x="692" y="104" fill="#888">…</text>
+  
+  <g fill="#fff" stroke="#000" stroke-width="2">
+    <circle cx="380" cy="50" r="6" />
+    <circle cx="112" cy="110" r="6" /><circle cx="237" cy="110" r="6" /><circle cx="460" cy="110" r="6" />
+  </g>
+  <circle cx="590" cy="110" r="6" fill="#fff" stroke="#888" stroke-width="2" />
+  <text x="394" y="55">()</text>
+  <text x="100" y="106" text-anchor="end">(0)</text>
+  <text x="225" y="106" text-anchor="end">(1)</text>
+  <text x="472" y="108">(k−1)</text><text x="602" y="108" fill="#888">(k)</text><g fill="#000">
+    <circle cx="102" cy="150" r="3" /><circle cx="120" cy="168" r="3" /><circle cx="94" cy="182" r="3" /><circle cx="132" cy="190" r="3" />
+    <circle cx="227" cy="150" r="3" /><circle cx="245" cy="168" r="3" /><circle cx="219" cy="182" r="3" /><circle cx="257" cy="190" r="3" />
+    <circle cx="450" cy="150" r="3" /><circle cx="468" cy="168" r="3" /><circle cx="442" cy="182" r="3" /><circle cx="480" cy="190" r="3" />
+  </g>
+  <g text-anchor="middle" font-size="12" fill="#555">
+    <text x="112" y="204">Tₘ</text><text x="237" y="204">Tₘ</text><text x="460" y="204">Tₘ</text><text x="590" y="204">Tₘ</text></g>
+  
+  <g stroke="#000" stroke-width="1.5">
+    <line x1="112" y1="258" x2="112" y2="222" />
+    <line x1="237" y1="258" x2="237" y2="222" />
+    <line x1="460" y1="258" x2="460" y2="222" />
+  </g>
+  <g fill="#000">
+    <polygon points="112,212 106,224 118,224" />
+    <polygon points="237,212 231,224 243,224" />
+    <polygon points="460,212 454,224 466,224" />
+  </g>
+  
+  <rect x="50" y="262" width="125" height="28" fill="#f4f4f4" stroke="#555" />
+  <rect x="175" y="262" width="125" height="28" fill="#eee" stroke="#555" />
+  <rect x="300" y="262" width="105" height="28" fill="#fff" stroke="#555" />
+  <rect x="405" y="262" width="110" height="28" fill="#f4f4f4" stroke="#555" />
+  <g text-anchor="middle">
+    <text x="112" y="281">T₀</text><text x="237" y="281">T₁</text><text x="352" y="281" fill="#555">…</text>
+    <text x="460" y="281">Tₖ₋₁</text></g>
+  <text x="64" y="314" text-anchor="end">Σ</text><text x="64" y="318" font-size="11">i &lt; k</text><text x="95.7" y="314">(Tᵢ, &lt;</text><text x="135.4" y="318" font-size="11">KB</text><text x="152.1" y="314">)：順序和</text><g font-size="13">
+    <text x="545" y="242">矢印：(i, s) ↦ (i) ⌢ fᵢ(s)</text><text x="545" y="262">黒い点：その像</text>
+    <text x="545" y="290">Fₘ についての定理 A：</text><text x="561" y="310">Fₘ →</text><text x="608.6" y="310" text-anchor="end">D</text><text x="608.6" y="314" font-size="10">L</text><text x="614.6" y="310">（提示 L）</text><text x="545" y="334">定理</text><text x="633.3" y="334" text-anchor="end">B：otp(D</text><text x="633.3" y="338" font-size="10">L</text><text x="639.3" y="334">, &lt;</text><text x="658.6" y="338" font-size="10">L</text><text x="664.6" y="334">) ≤ ρₙ</text></g>
+</svg>

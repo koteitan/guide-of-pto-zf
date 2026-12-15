@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="292" viewBox="0 0 800 292" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="800" height="292" fill="#ffffff" />
+  
+  <text x="20" y="26" font-size="16">Fₙ</text><g stroke="#000" stroke-width="1.5">
+    <line x1="260" y1="46" x2="100" y2="104" />
+    <line x1="260" y1="46" x2="240" y2="104" />
+    <line x1="260" y1="46" x2="380" y2="104" />
+  </g>
+  <line x1="260" y1="46" x2="460" y2="100" stroke="#bbb" stroke-width="1.5" stroke-dasharray="5 4" />
+  <text x="476" y="108" fill="#555">…</text>
+  <g fill="#f4f4f4" stroke="#555">
+    <polygon points="100,118 45,220 155,220" />
+    <polygon points="240,118 185,220 295,220" />
+    <polygon points="380,118 325,220 435,220" />
+  </g>
+  <g fill="#fff" stroke="#000" stroke-width="2">
+    <circle cx="260" cy="40" r="6" />
+    <circle cx="100" cy="110" r="6" /><circle cx="240" cy="110" r="6" /><circle cx="380" cy="110" r="6" />
+  </g>
+  <text x="274" y="45">()</text>
+  <text x="88" y="106" text-anchor="end">(0)</text>
+  <text x="228" y="106" text-anchor="end">(1)</text>
+  <text x="392" y="106">(2)</text>
+  <g text-anchor="middle" fill="#555">
+    <text x="100" y="205">Tₙ</text><text x="240" y="205">Tₙ</text><text x="380" y="205">Tₙ</text></g>
+  
+  <text x="700" y="80" text-anchor="middle" font-size="16">Tₙ</text><polygon points="700,118 645,220 755,220" fill="#f4f4f4" stroke="#555" />
+  <circle cx="700" cy="110" r="6" fill="#fff" stroke="#000" stroke-width="2" />
+  <text x="714" y="106">()</text>
+  
+  <line x1="420" y1="178" x2="640" y2="178" stroke="#000" stroke-width="1.5" stroke-dasharray="5 4" />
+  <polygon points="652,178 640,172 640,184" fill="#000" />
+  <text x="536" y="170" text-anchor="middle">tail</text>
+  
+  <text x="20" y="252" font-size="13">最初の項 c₁ は任意の自然数である。その下の列 s は tail(s) ∈ Tₙ を満たす。</text><text x="20" y="276" font-size="13">tail(c₁, c₂, …,</text><text x="121.8" y="276" text-anchor="end" font-size="13">c</text><text x="121.8" y="280" font-size="10">L</text><text x="127.8" y="276" font-size="13">)</text><text x="140.2" y="276" font-size="13">= (c₂, …,</text><text x="213" y="276" text-anchor="end" font-size="13">c</text><text x="213" y="280" font-size="10">L</text><text x="219" y="276" font-size="13">)。</text><text y="276" font-size="13" x="239.1">図の矢印は (2) の下の列について描いた。</text>
+</svg>

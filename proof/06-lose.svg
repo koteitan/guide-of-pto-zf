@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="840" height="330" fill="#ffffff"/>
+  <text x="24.0" y="30" font-weight="bold">1. 黙って進んだ先</text>
+  <rect x="75.0" y="61.0" width="150" height="34" rx="4" fill="#f4f4f4" stroke="#000" stroke-width="1.5"/>
+  <text x="150.0" y="83" text-anchor="middle">(a, S) は負け</text>
+  <line x1="150" y1="95" x2="64.79390660206265" y2="230.38301506561157" stroke="#888" stroke-width="1.5"/>
+  <polygon points="60.0,238.0 61.5,227.1 69.1,231.9" fill="#888"/>
+  <rect x="30.0" y="239.0" width="60" height="34" rx="4" fill="#f4f4f4" stroke="#888" stroke-width="1.5"/>
+  <text x="60.0" y="261" text-anchor="middle" fill="#888">…</text>
+  <line x1="150" y1="95" x2="150.0" y2="229.0" stroke="#000" stroke-width="1.5"/>
+  <polygon points="150.0,238.0 145.5,228.0 154.5,228.0" fill="#000"/>
+  <rect x="91.0" y="239.0" width="118" height="34" rx="4" fill="#f4f4f4" stroke="#000" stroke-width="1.5"/>
+  <text x="150.0" y="261" text-anchor="middle" font-size="13">(b, S) は負け</text>
+  <line x1="150" y1="95" x2="235.20609339793737" y2="230.38301506561157" stroke="#888" stroke-width="1.5"/>
+  <polygon points="240.0,238.0 230.9,231.9 238.5,227.1" fill="#888"/>
+  <rect x="210.0" y="239.0" width="60" height="34" rx="4" fill="#f4f4f4" stroke="#888" stroke-width="1.5"/>
+  <text x="240.0" y="261" text-anchor="middle" fill="#888">…</text>
+  <text x="150.0" y="300" text-anchor="middle" font-size="13" fill="#555">a →ₙ⁺ b となるすべての b</text>
+  <line x1="300" y1="15" x2="300" y2="315" stroke="#bbb" stroke-width="1"/>
+  <text x="320.0" y="30" font-weight="bold">2. どの問いにも</text>
+  <rect x="515.0" y="61.0" width="150" height="34" rx="4" fill="#f4f4f4" stroke="#000" stroke-width="1.5"/>
+  <text x="590.0" y="83" text-anchor="middle">(a, S) は負け</text>
+  <line x1="590" y1="95" x2="590.0" y2="109.0" stroke="#000" stroke-width="1.5"/>
+  <polygon points="590.0,118.0 585.5,108.0 594.5,108.0" fill="#000"/>
+  <rect x="500.0" y="118.0" width="180" height="34" rx="4" fill="#f4f4f4" stroke="#000" stroke-width="1.5"/>
+  <text x="590.0" y="140" text-anchor="middle">S についての問い Q</text>
+  <text x="690.0" y="140" font-size="13" fill="#555">どれでも</text>
+  <line x1="590" y1="152" x2="590.0" y2="174.0" stroke="#000" stroke-width="1.5"/>
+  <polygon points="590.0,183.0 585.5,173.0 594.5,173.0" fill="#000"/>
+  <circle cx="590" cy="196" r="13" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="590.0" y="201" text-anchor="middle">x</text>
+  <text x="612.0" y="201" font-size="13" fill="#555">合法な応答を 1 つ（相手が先に選ぶ）</text>
+  <line x1="590" y1="209" x2="468.5832412624172" y2="247.2929777556992" stroke="#888" stroke-width="1.5"/>
+  <polygon points="460.0,250.0 468.2,242.7 470.9,251.3" fill="#888"/>
+  <rect x="410.0" y="251.0" width="100" height="34" rx="4" fill="#f4f4f4" stroke="#888" stroke-width="1.5"/>
+  <text x="460.0" y="273" text-anchor="middle" fill="#888">…</text>
+  <line x1="590" y1="209" x2="590.0" y2="241.0" stroke="#000" stroke-width="1.5"/>
+  <polygon points="590.0,250.0 585.5,240.0 594.5,240.0" fill="#000"/>
+  <rect x="515.0" y="251.0" width="150" height="34" rx="4" fill="#f4f4f4" stroke="#000" stroke-width="1.5"/>
+  <text x="590.0" y="273" text-anchor="middle" font-size="13">(b, x :: S) は負け</text>
+  <line x1="590" y1="209" x2="711.4167587375829" y2="247.2929777556992" stroke="#888" stroke-width="1.5"/>
+  <polygon points="720.0,250.0 709.1,251.3 711.8,242.7" fill="#888"/>
+  <rect x="670.0" y="251.0" width="100" height="34" rx="4" fill="#f4f4f4" stroke="#888" stroke-width="1.5"/>
+  <text x="720.0" y="273" text-anchor="middle" fill="#888">…</text>
+  <text x="590.0" y="312" text-anchor="middle" font-size="13" fill="#555">a →ₙ⁺ b となるすべての b（Dots の側がどれを選んでも）</text>
+</svg>

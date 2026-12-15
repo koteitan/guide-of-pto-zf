@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="290" viewBox="0 0 860 290" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="860" height="290" fill="#ffffff" />
+  
+  <text x="20" y="22">下界：n を固定し、定理 A の L と e を取る</text><line x1="40" y1="76" x2="828" y2="76" stroke="#000" stroke-width="1.5" />
+  <polygon points="840,76 828,70 828,82" fill="#000" />
+  <line x1="40" y1="68" x2="40" y2="84" stroke="#000" stroke-width="1.5" />
+  <text x="40" y="104" text-anchor="middle">0</text>
+  <g stroke="#000" stroke-width="2">
+    <line x1="150" y1="66" x2="150" y2="86" />
+    <line x1="340" y1="66" x2="340" y2="86" />
+    <line x1="540" y1="66" x2="540" y2="86" />
+    <line x1="720" y1="66" x2="720" y2="86" />
+  </g>
+  <g text-anchor="middle">
+    <text x="150" y="104">ρₙ</text><text x="362.3" y="104" text-anchor="end">otp(Tₙ, &lt;</text><text x="362.3" y="108" text-anchor="start" font-size="11">KB</text><text x="379" y="104" text-anchor="start">)</text><text x="541.9" y="104" text-anchor="end">otp(D</text><text x="541.9" y="108" text-anchor="start" font-size="11">L</text><text x="548.5" y="104" text-anchor="start">, &lt;</text><text x="569.3" y="108" text-anchor="start" font-size="11">L</text><text x="575.9" y="104" text-anchor="start">)</text><text x="720" y="104">‖ZF‖</text>
+    <text x="245" y="104" font-size="16">&lt;</text>
+    <text x="440" y="104" font-size="16">≤</text>
+    <text x="630" y="104" font-size="16">≤</text>
+  </g>
+  <g text-anchor="middle" font-size="12" fill="#555">
+    <text x="245" y="58">系 3</text>
+    <text x="440" y="58">e は順序を保つ単射</text><text x="630" y="58">定義 7</text>
+  </g>
+  <text x="20" y="134" font-size="13">n についての上限を取る：ρ = supₙ ρₙ ≤ ‖ZF‖</text><line x1="10" y1="152" x2="850" y2="152" stroke="#bbb" />
+  
+  <text x="20" y="178">上界：提示 L を固定し、定理 B の n を取る</text><line x1="40" y1="230" x2="828" y2="230" stroke="#000" stroke-width="1.5" />
+  <polygon points="840,230 828,224 828,236" fill="#000" />
+  <line x1="40" y1="222" x2="40" y2="238" stroke="#000" stroke-width="1.5" />
+  <text x="40" y="258" text-anchor="middle">0</text>
+  <g stroke="#000" stroke-width="2">
+    <line x1="150" y1="220" x2="150" y2="240" />
+    <line x1="340" y1="220" x2="340" y2="240" />
+    <line x1="540" y1="220" x2="540" y2="240" />
+  </g>
+  <g text-anchor="middle">
+    <text x="151.9" y="258" text-anchor="end">otp(D</text><text x="151.9" y="262" text-anchor="start" font-size="11">L</text><text x="158.5" y="258" text-anchor="start">, &lt;</text><text x="179.3" y="262" text-anchor="start" font-size="11">L</text><text x="185.9" y="258" text-anchor="start">)</text><text x="340" y="258">ρₙ</text><text x="540" y="258">ρ</text>
+    <text x="245" y="258" font-size="16">≤</text>
+    <text x="440" y="258" font-size="16">≤</text>
+  </g>
+  <g text-anchor="middle" font-size="12" fill="#555">
+    <text x="245" y="212">定理 B</text>
+    <text x="440" y="212">ρ = supₙ ρₙ</text></g>
+  <text x="20" y="284" font-size="13">L についての上限を取る：‖ZF‖ ≤ ρ</text></svg>

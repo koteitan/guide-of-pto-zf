@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="820" height="330" fill="#ffffff"/>
+  <text x="20.0" y="26" font-size="15" font-weight="bold">例：(V, ε) の中の双模倣 R</text>
+  <line x1="122.0" y1="75.0" x2="308.0" y2="75.0" stroke="#888" stroke-width="2" stroke-dasharray="2 3"/>
+  <text x="215.0" y="67" text-anchor="middle" font-size="13" fill="#555">R</text>
+  <line x1="124.0" y1="195.0" x2="256.0" y2="195.0" stroke="#888" stroke-width="2" stroke-dasharray="2 3"/>
+  <text x="190.0" y="187" text-anchor="middle" font-size="13" fill="#555">R</text>
+  <path d="M 100 210 Q 245 268 390 210" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="2 3"/>
+  <text x="245.0" y="254" text-anchor="middle" font-size="13" fill="#555">R</text>
+  <line x1="100.0" y1="180.0" x2="100.0" y2="98.0" stroke="#000" stroke-width="1.5"/><polygon points="100.0,90.0 104.5,99.0 95.5,99.0" fill="#000"/>
+  <line x1="280.0" y1="180.0" x2="318.6" y2="97.2" stroke="#000" stroke-width="1.5"/><polygon points="322.0,90.0 322.3,100.1 314.1,96.3" fill="#000"/>
+  <line x1="390.0" y1="180.0" x2="342.0" y2="96.9" stroke="#000" stroke-width="1.5"/><polygon points="338.0,90.0 346.4,95.5 338.6,100.0" fill="#000"/>
+  <text x="108.0" y="140">ε</text>
+  <text x="290.0" y="140">ε</text>
+  <text x="366.0" y="140">ε</text>
+  <rect x="78.0" y="60" width="44" height="30" rx="8" fill="#f4f4f4" stroke="#000" stroke-width="1.2"/>
+  <text x="100.0" y="80" text-anchor="middle">X</text>
+  <rect x="308.0" y="60" width="44" height="30" rx="8" fill="#f4f4f4" stroke="#000" stroke-width="1.2"/>
+  <text x="330.0" y="80" text-anchor="middle">Y</text>
+  <rect x="76.0" y="180" width="48" height="30" rx="8" fill="#f4f4f4" stroke="#000" stroke-width="1.2"/>
+  <text x="100.0" y="200" text-anchor="middle">X₁</text>
+  <rect x="256.0" y="180" width="48" height="30" rx="8" fill="#f4f4f4" stroke="#000" stroke-width="1.2"/>
+  <text x="280.0" y="200" text-anchor="middle">Y₁</text>
+  <rect x="366.0" y="180" width="48" height="30" rx="8" fill="#f4f4f4" stroke="#000" stroke-width="1.2"/>
+  <text x="390.0" y="200" text-anchor="middle">Y₂</text>
+  <text x="20.0" y="296" font-size="13">X₁、Y₁、Y₂ は要素を持たないとする。</text>
+  <text x="20.0" y="318" font-size="13">R = {(X, Y), (X₁, Y₁), (X₁, Y₂)} が集合で表されるとき、X ≃ Y。</text>
+  <line x1="458.0" y1="135.0" x2="520.0" y2="135.0" stroke="#000" stroke-width="2"/><polygon points="528.0,135.0 519.0,139.5 519.0,130.5" fill="#000"/>
+  <text x="493.0" y="125" text-anchor="middle">val</text>
+  <text x="545.0" y="26" font-size="15" font-weight="bold">商 V / ≃ の中</text>
+  <line x1="680.0" y1="180.0" x2="680.0" y2="98.0" stroke="#000" stroke-width="1.5"/><polygon points="680.0,90.0 684.5,99.0 675.5,99.0" fill="#000"/>
+  <text x="688.0" y="140">∈</text>
+  <rect x="595.0" y="60" width="170" height="30" rx="8" fill="#f4f4f4" stroke="#000" stroke-width="1.2"/>
+  <text x="680.0" y="80" text-anchor="middle">val(X) = val(Y)</text>
+  <rect x="555.0" y="180" width="250" height="30" rx="8" fill="#f4f4f4" stroke="#000" stroke-width="1.2"/>
+  <text x="680.0" y="200" text-anchor="middle">val(X₁) = val(Y₁) = val(Y₂)</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="536" viewBox="0 0 800 536" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="800" height="536" fill="#ffffff"/>
+  <line x1="110.0" y1="130.0" x2="110.0" y2="110.0" stroke="#000" stroke-width="1.6"/>
+  <polygon points="110.0,100.0 115.0,111.0 105.0,111.0" fill="#000"/>
+  <line x1="110.0" y1="80.0" x2="110.0" y2="60.0" stroke="#000" stroke-width="1.6"/>
+  <polygon points="110.0,50.0 115.0,61.0 105.0,61.0" fill="#000"/>
+  <circle cx="110" cy="140" r="9" fill="#000"/>
+  <text x="94" y="145" font-size="13" text-anchor="end">α(0)</text>
+  <text x="99" y="131" font-size="11" text-anchor="end" fill="#555">0</text>
+  <circle cx="110" cy="90" r="9" fill="#000"/>
+  <text x="94" y="95" font-size="13" text-anchor="end">α(1)</text>
+  <text x="99" y="81" font-size="11" text-anchor="end" fill="#555">1</text>
+  <circle cx="110" cy="40" r="9" fill="#000"/>
+  <text x="94" y="45" font-size="13" text-anchor="end">v</text>
+  <text x="99" y="31" font-size="11" text-anchor="end" fill="#555">2</text>
+  <text x="126" y="45" font-size="12" fill="#555">新しい点 m</text>
+  <polyline points="172,82 178,82 178,148 172,148" fill="none" stroke="#555" stroke-width="1.2"/>
+  <text x="186" y="120" font-size="13">a</text>
+  <text x="290" y="26" font-size="14">補題 11：a からの誕生 b で、黒い点 m = 2 が生まれる</text>
+  <text x="290" y="52" font-size="13">α は自分の札を持つ：⟨a, Mask₁(a, α)⟩ ∈ tok(α(1))</text>
+  <text x="290" y="74" font-size="13">Mask₁(a, α)(0) = α(0)（0 ≺ₐ 1 なので）</text>
+  <text x="290" y="96" font-size="13">点 2 のしおりの局面は a、範囲の始点は 0 である。</text>
+  <text x="290" y="118" font-size="13">この札が、新しい点 2 の受け取り（j = 1）になる。</text>
+  <line x1="10" y1="162" x2="790" y2="162" stroke="#bbb" stroke-width="1"/>
+  <line x1="110.0" y1="290.0" x2="110.0" y2="270.0" stroke="#000" stroke-width="1.6"/>
+  <polygon points="110.0,260.0 115.0,271.0 105.0,271.0" fill="#000"/>
+  <line x1="110.0" y1="240.0" x2="110.0" y2="220.0" stroke="#000" stroke-width="1.6"/>
+  <polygon points="110.0,210.0 115.0,221.0 105.0,221.0" fill="#000"/>
+  <circle cx="110" cy="300" r="9" fill="#000"/>
+  <text x="94" y="305" font-size="13" text-anchor="end">β(0)</text>
+  <text x="99" y="291" font-size="11" text-anchor="end" fill="#555">0</text>
+  <circle cx="110" cy="250" r="9" fill="#000"/>
+  <text x="94" y="255" font-size="13" text-anchor="end">β(1)</text>
+  <text x="99" y="241" font-size="11" text-anchor="end" fill="#555">1</text>
+  <circle cx="110" cy="200" r="9" fill="#000"/>
+  <text x="94" y="205" font-size="13" text-anchor="end">β(2)</text>
+  <text x="99" y="191" font-size="11" text-anchor="end" fill="#555">2</text>
+  <text x="126" y="255" font-size="12" fill="#555">鍵 i</text>
+  <text x="126" y="205" font-size="12" fill="#555">印 t</text>
+  <polyline points="172,242 178,242 178,308 172,308" fill="none" stroke="#555" stroke-width="1.2"/>
+  <text x="186" y="280" font-size="12">t の範囲</text>
+  <text x="290" y="188" font-size="14">補題 9 の 1〜3：b から、鍵 i = 1、印 t = 2 で畳む（β = α ⌢ v）</text>
+  <text x="290" y="214" font-size="13">r = a（印のしおりの局面）、j = 1（鍵の範囲の中での位置）</text>
+  <text x="290" y="236" font-size="13">受け取り：⟨r, f⟩ ∈ tok(β(1))、f(0) = β(0)</text>
+  <text x="415.5" y="258" font-size="13" text-anchor="end">支払い済み：Restₙ(κ</text>
+  <text x="416" y="262" font-size="10">b</text>
+  <text x="422.9" y="258" font-size="13">(1), r, γ)、f = Mask₁(r, γ) を満たす γ がある</text>
+  <text x="290" y="280" font-size="13">γ(0) = β(0)。位置 1 は橋を持つので、ran(γ) ⊆ dom(β(2))</text>
+  <line x1="10" y1="322" x2="790" y2="322" stroke="#bbb" stroke-width="1"/>
+  <line x1="110.0" y1="460.0" x2="110.0" y2="440.0" stroke="#000" stroke-width="1.6"/>
+  <polygon points="110.0,430.0 115.0,441.0 105.0,441.0" fill="#000"/>
+  <line x1="220.0" y1="460.0" x2="220.0" y2="440.0" stroke="#000" stroke-width="1.6"/>
+  <polygon points="220.0,430.0 225.0,441.0 215.0,441.0" fill="#000"/>
+  <line x1="220.0" y1="410.0" x2="220.0" y2="390.0" stroke="#000" stroke-width="1.6"/>
+  <polygon points="220.0,380.0 225.0,391.0 215.0,391.0" fill="#000"/>
+  <line x1="119.1" y1="415.9" x2="201.8" y2="378.3" stroke="#000" stroke-width="1.6"/>
+  <polygon points="210.9,374.1 203.0,383.2 198.8,374.1" fill="#000"/>
+  <text x="160" y="389" font-size="12" text-anchor="middle" fill="#555">橋</text>
+  <line x1="120.0" y1="470.0" x2="210.0" y2="470.0" stroke="#000" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="165" y="492" font-size="11" text-anchor="middle" fill="#555">支え・イデアル</text>
+  <circle cx="110" cy="470" r="9" fill="#000"/>
+  <text x="94" y="475" font-size="13" text-anchor="end">γ(0)</text>
+  <text x="99" y="461" font-size="11" text-anchor="end" fill="#555">0</text>
+  <circle cx="110" cy="420" r="9" fill="#000"/>
+  <text x="94" y="425" font-size="13" text-anchor="end">γ(1)</text>
+  <text x="99" y="411" font-size="11" text-anchor="end" fill="#555">1</text>
+  <circle cx="220" cy="470" r="9" fill="#000"/>
+  <text x="236" y="475" font-size="13">β(0)</text>
+  <text x="231" y="461" font-size="11" fill="#555">2</text>
+  <circle cx="220" cy="420" r="9" fill="#000"/>
+  <text x="236" y="425" font-size="13">β(1)</text>
+  <text x="231" y="411" font-size="11" fill="#555">3</text>
+  <circle cx="220" cy="370" r="9" fill="#000"/>
+  <text x="236" y="375" font-size="13">β(2)</text>
+  <text x="231" y="361" font-size="11" fill="#555">4</text>
+  <text x="110" y="398" font-size="12" text-anchor="middle" fill="#555">r</text>
+  <text x="220" y="349" font-size="12" text-anchor="middle" fill="#555">u</text>
+  <text x="290" y="348" font-size="14">補題 9 の 4〜6：b′ は r（左）と u（右）の貼り付け。η は左が γ、右が β</text>
+  <text x="290" y="374" font-size="13">支え・イデアル 0 ≡ 2：γ(0) = β(0)</text>
+  <text x="290" y="396" font-size="13">橋 0 → 4、1 → 4：ran(γ) ⊆ dom(β(2))</text>
+  <text x="290" y="418" font-size="13">補題 4 で、η は b′ の評価である</text>
+  <text x="290" y="440" font-size="13">q(u) = 1 は q(b) = 2、鍵の上限 3、q(r) = 2 より小さい</text>
+  <text x="366.4" y="462" font-size="13" text-anchor="end">約束 Restₙ(κ</text>
+  <text x="366.9" y="466" font-size="10">b</text>
+  <text x="373.8" y="462" font-size="13">(1), r, γ) から b′ ∈ G</text>
+  <line x1="10" y1="506" x2="790" y2="506" stroke="#bbb" stroke-width="1"/>
+  <text x="10" y="526" font-size="12" fill="#555">矢印 x → y：x ≺ y。破線：≡。推移律で出る矢印は省く。</text>
+</svg>

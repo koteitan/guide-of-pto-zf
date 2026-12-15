@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="205" viewBox="0 0 500 205" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="500" height="205" fill="#ffffff"/>
+  <path d="M 76.9 161.4 Q 170.0 45.0 319.0 49.7" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <polygon points="319.0,49.7 309.9,53.4 310.1,45.3" fill="#888"/>
+  <line x1="80.0" y1="165.4" x2="190.0" y2="114.6" stroke="#000" stroke-width="2.2"/>
+  <polygon points="190.0,114.6 183.5,122.1 180.1,114.7" fill="#000"/>
+  <line x1="210.0" y1="105.4" x2="320.0" y2="54.6" stroke="#000" stroke-width="2.2"/>
+  <polygon points="320.0,54.6 313.5,62.1 310.1,54.7" fill="#000"/>
+  <circle cx="70.0" cy="170.0" r="12" fill="#fff" stroke="#555" stroke-width="1.5"/>
+  <text x="70.0" y="175.0" font-size="13" text-anchor="middle" fill="#000">x</text>
+  <circle cx="200.0" cy="110.0" r="9" fill="#fff" stroke="#000" stroke-width="2"/>
+  <circle cx="330.0" cy="50.0" r="9" fill="#000"/>
+  <text x="216.0" y="128.0" font-size="12" text-anchor="start" fill="#000">新しい白い点 m</text>
+  <text x="346.0" y="55.0" font-size="12" text-anchor="start" fill="#000">黒い点 b</text>
+  <text x="86.0" y="192.0" font-size="12" text-anchor="start" fill="#000">古い点 x</text>
+  <text x="150.0" y="60.0" font-size="12" text-anchor="middle" fill="#555">p の中で x ≺ₚ b</text>
+  <text x="330.0" y="150.0" font-size="12" text-anchor="start" fill="#000">新しい矢 (x, m) と (m, b)</text>
+</svg>

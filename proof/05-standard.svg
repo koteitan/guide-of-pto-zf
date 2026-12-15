@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="238" viewBox="0 0 620 238" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="620" height="238" fill="#ffffff"/>
+  <rect x="10" y="10" width="600" height="196" rx="8" fill="#fff" stroke="#000" stroke-width="1.4"/>
+  <text x="35" y="34" font-size="15" text-anchor="end">ω</text>
+  <text x="35.5" y="28" font-size="12">V</text>
+  <rect x="26" y="48" width="270" height="142" rx="6" fill="#fff" stroke="#888" stroke-width="1"/>
+  <text x="38" y="70" font-size="13">標準的な数</text>
+  <rect x="40" y="84" width="160" height="94" rx="6" fill="#eee" stroke="#888" stroke-width="1"/>
+  <text x="52" y="110" font-size="13">数詞 0, 1, …, n</text>
+  <text x="52" y="134" font-size="13">q(a) の値</text>
+  <text x="52" y="158" font-size="12" fill="#555">補題 5</text>
+  <text x="212" y="170" font-size="13" fill="#555">n + 1, …</text>
+  <rect x="312" y="48" width="284" height="142" rx="6" fill="#f4f4f4" stroke="#888" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="324" y="70" font-size="13">標準的でない数</text>
+  <text x="343" y="92" font-size="11" text-anchor="end" fill="#555">（ω</text>
+  <text x="343.5" y="86" font-size="8" fill="#555">V</text>
+  <text x="348.8" y="92" font-size="11" fill="#555">が標準的でないとき）</text>
+  <text x="410" y="136" font-size="13">a の符号</text>
+  <text x="410" y="168" font-size="13">e（書く手の列の長さ）</text>
+  <line x1="404.0" y1="131.0" x2="212.0" y2="131.0" stroke="#555" stroke-width="1.4"/>
+  <polygon points="202.0,131.0 213.0,126.0 213.0,136.0" fill="#555"/>
+  <text x="250" y="124" font-size="13" text-anchor="middle" fill="#555">q</text>
+  <text x="10" y="228" font-size="12" fill="#555">数詞の大小は ℕ と同じ：k, k′ ≤ n について、数詞 k &lt; 数詞 k′ ⟺ k &lt; k′</text>
+</svg>

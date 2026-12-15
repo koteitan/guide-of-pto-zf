@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="345" viewBox="0 0 820 345" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="820" height="345" fill="#ffffff"/>
+  <rect x="20" y="14" width="780" height="166" rx="12" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <text x="36.0" y="40" font-weight="bold">S（補題 13）：受け取られた項 t の行の値 c(⟨t⟩) の集合</text>
+  <path d="M 650.0 106.0 Q 580.0 72.0 517.2 102.5" fill="none" stroke="#000" stroke-width="1.5"/><polygon points="510.0,106.0 516.1,98.0 520.1,106.1" fill="#000"/>
+  <text x="531.7" y="80" text-anchor="end" font-size="12" fill="#555">φ</text><text x="531.7" y="74" font-size="10" fill="#555">ω</text><text x="539.0" y="80" font-size="12" fill="#555">(c(⟨u⟩), c(⟨t⟩))</text>
+  <path d="M 450.0 106.0 Q 380.0 72.0 317.2 102.5" fill="none" stroke="#000" stroke-width="1.5"/><polygon points="310.0,106.0 316.1,98.0 320.1,106.1" fill="#000"/>
+  <text x="328.9" y="80" text-anchor="end" font-size="12" fill="#555">φ</text><text x="328.9" y="74" font-size="10" fill="#555">ω</text><text x="336.2" y="80" font-size="12" fill="#555">(c(⟨u′⟩), c(⟨u⟩))</text>
+  <path d="M 250.0 106.0 Q 180.0 72.0 117.0 106.2" fill="none" stroke="#000" stroke-width="1.5"/><polygon points="110.0,110.0 115.8,101.8 120.1,109.7" fill="#000"/>
+  <text x="80.0" y="127" text-anchor="middle">…</text>
+  <rect x="632.0" y="106" width="96" height="32" rx="8" fill="#f4f4f4" stroke="#000" stroke-width="1.2"/>
+  <text x="680.0" y="127" text-anchor="middle">c(⟨t⟩)</text>
+  <rect x="432.0" y="106" width="96" height="32" rx="8" fill="#f4f4f4" stroke="#000" stroke-width="1.2"/>
+  <text x="480.0" y="127" text-anchor="middle">c(⟨u⟩)</text>
+  <rect x="232.0" y="106" width="96" height="32" rx="8" fill="#f4f4f4" stroke="#000" stroke-width="1.2"/>
+  <text x="280.0" y="127" text-anchor="middle">c(⟨u′⟩)</text>
+  <text x="317.6" y="166" text-anchor="end" font-size="13">受け取られた t には、受け取られた u があって φ</text><text x="317.6" y="160" font-size="10">ω</text><text x="324.9" y="166" font-size="13">(c(⟨u⟩), c(⟨t⟩))（補題 12 の 3、定理 11）</text>
+  <rect x="20" y="202" width="330" height="70" rx="6" fill="#f4f4f4" stroke="#888" stroke-width="1.2"/>
+  <text x="52.8" y="226" text-anchor="end" font-size="13" font-weight="bold">Min</text><text x="52.8" y="230" font-size="10" font-weight="bold">L</text><text x="57.8" y="226" font-size="13" font-weight="bold"> を S に使う（ZF のモデルで）</text>
+  <text x="32.0" y="250" font-size="13">S の要素 z で、S のどの y でも</text>
+  <text x="41.1" y="268" text-anchor="end" font-size="13">φ</text><text x="41.1" y="262" font-size="10">ω</text><text x="48.4" y="268" font-size="13">(y, z) でないものがある</text>
+  <rect x="400" y="202" width="400" height="70" rx="6" fill="#f4f4f4" stroke="#888" stroke-width="1.2"/>
+  <text x="412.0" y="226" font-size="13" font-weight="bold">z = c(⟨t⟩) に補題 12 の 3 と定理 11 を使う</text>
+  <text x="412.0" y="250" font-size="13">受け取られた u で c(⟨u⟩) ∈ S、</text>
+  <text x="421.1" y="268" text-anchor="end" font-size="13">φ</text><text x="421.1" y="262" font-size="10">ω</text><text x="428.4" y="268" font-size="13">(c(⟨u⟩), z)</text>
+  <line x1="185.0" y1="274.0" x2="362.1" y2="308.5" stroke="#000" stroke-width="1.5"/><polygon points="370.0,310.0 360.3,312.7 362.0,303.9" fill="#000"/>
+  <line x1="600.0" y1="274.0" x2="457.8" y2="308.1" stroke="#000" stroke-width="1.5"/><polygon points="450.0,310.0 457.7,303.5 459.8,312.3" fill="#000"/>
+  <text x="410.0" y="332" text-anchor="middle" font-weight="bold">z の最小性に反する（矛盾）</text>
+</svg>

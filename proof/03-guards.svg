@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="306" viewBox="0 0 760 306" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="760" height="306" fill="#ffffff" />
+  
+  <rect x="10" y="10" width="740" height="286" rx="12" fill="#fff" stroke="#000" stroke-width="1.5" />
+  <text x="24" y="34">ZF のモデル V</text><rect x="200" y="50" width="535" height="232" rx="12" fill="#f4f4f4" stroke="#555" stroke-width="1.5" />
+  <text x="223.4" y="74" text-anchor="end">g</text><text x="223.4" y="68" font-size="11">ω</text><text x="239" y="74">が成り立つ V</text><text x="214" y="94" font-size="13" fill="#555">（ZF と</text><text x="272.7" y="94" text-anchor="end" font-size="13" fill="#555">Φ</text><text x="272.7" y="98" font-size="10" fill="#555">σ₁</text><text x="286.2" y="94" font-size="13" fill="#555">, …, Φ</text><text x="328.9" y="98" font-size="10" fill="#555">σₖ</text><text x="346.3" y="94" font-size="13" fill="#555">のモデル）</text><rect x="450" y="112" width="270" height="156" rx="12" fill="#eee" stroke="#000" stroke-width="1.5" />
+  <text x="464" y="136">真の算術を満たす V</text><text x="464" y="156" font-size="13" fill="#555">（T* のモデル）</text><text x="464" y="186" font-size="13">系</text><text x="523.7" y="186" text-anchor="end" font-size="13">8：Min</text><text x="523.7" y="190" font-size="11">L</text><text x="534.6" y="186" font-size="13">の I = ωⱽ の場合が</text><text x="464" y="205" font-size="13">成り立つ</text>
+  <text x="464" y="232" font-size="13">完全性定理：T* は</text><text x="598.6" y="232" text-anchor="end" font-size="13">Min</text><text x="598.6" y="236" font-size="11">Lᴳ⁰</text><text x="618.1" y="232" font-size="13">を</text><text x="464" y="251" font-size="13">証明する</text>
+  
+  <text x="240" y="138" text-anchor="end" font-size="13">Min</text><text x="240" y="142" font-size="11">Lᴳ⁰</text><text x="259.5" y="138" font-size="13">が成り立つ</text><text x="214" y="158" font-size="13">それを S に使い、</text><text x="240" y="178" text-anchor="end" font-size="13">Min</text><text x="240" y="182" font-size="11">Lᵍ</text><text x="254.7" y="178" font-size="13">の結論を得る</text><line x1="446" y1="240" x2="232" y2="240" stroke="#000" stroke-width="1.5" />
+  <polygon points="222,240 234,234 234,246" fill="#000" />
+  <text x="334" y="230" text-anchor="middle" font-size="13">コンパクト性定理</text>
+  <text x="334" y="264" text-anchor="middle" font-size="12" fill="#555">有限個の σ₁, …, σₖ で足りる</text><text x="32.7" y="134" text-anchor="end" font-size="13">g</text><text x="32.7" y="128" font-size="10">ω</text><text x="47" y="134" font-size="13">が成り立たない V</text><text x="24" y="162" font-size="13">Lᵍ の定義域の翻訳は</text><text x="24" y="182" font-size="13">空である</text>
+  <text x="50" y="210" text-anchor="end" font-size="13">Min</text><text x="50" y="214" font-size="11">Lᵍ</text><text x="64.7" y="210" font-size="13">は自明に</text><text x="24" y="230" font-size="13">成り立つ</text>
+</svg>

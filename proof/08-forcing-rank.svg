@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="880" height="330" fill="#ffffff"/>
+  <text x="20.0" y="26" fill="#555">論理式の部分</text>
+  <text x="212.0" y="26" fill="#555">段階 rk（定義 5）</text>
+  <text x="400.0" y="26" fill="#555">強制関係（定義 6。自由変数への割り当ては省略）</text>
+  <line x1="15.0" y1="36.0" x2="870.0" y2="36.0" stroke="#bbb" stroke-width="1"/>
+  <text x="20.0" y="66">∀y₀ (y₀ ∈ y₁ → ⊥)</text>
+  <text x="212.0" y="66">2 + 2 = 4</text>
+  <text x="400.0" y="66">a ⊩ ∀y₀ (…)  :⟺  ¬₃( ∃u ¬₂( a ⊩ (y₀ ∈ y₁ → ⊥)[y₀ ↦ u] ) )</text>
+  <text x="400.0" y="88" font-size="12" fill="#555">中の論理式 y₀ ∈ y₁ → ⊥ の rk は 2。外側は ¬₃（3 = 2 + 1）、内側は ¬₂</text>
+  <text x="46.0" y="134">y₀ ∈ y₁ → ⊥</text>
+  <text x="212.0" y="134">1 + max(0, 0 + 1) = 2</text>
+  <text x="400.0" y="134">a ⊩ (y₀ ∈ y₁ → ⊥)  :⟺  ¬₁( a ⊩ (y₀ ∈ y₁) ∧ ¬₀(a ⊩ ⊥) )</text>
+  <text x="400.0" y="156" font-size="12" fill="#555">外側 m = max(rk(y₀ ∈ y₁), rk(⊥) + 1) = max(0, 0 + 1) = 1、内側は ¬₀（rk(⊥) = 0）</text>
+  <text x="72.0" y="200">y₀ ∈ y₁</text>
+  <text x="212.0" y="200">0</text>
+  <text x="558.8" y="200" text-anchor="end">a ⊩ (y₀ ∈ y₁)  :⟺  E(a, x</text><text x="558.8" y="204" font-size="11">y₀</text><text x="574.9" y="200">, x</text><text x="587.3" y="204" font-size="11">y₁</text><text x="603.5" y="200">)</text>
+  <text x="72.0" y="248">⊥</text>
+  <text x="212.0" y="248">0</text>
+  <text x="400.0" y="248">a ⊩ ⊥  :⟺  偽</text>
+  <line x1="26.0" y1="74.0" x2="26.0" y2="129.0" stroke="#888" stroke-width="1.2"/>
+  <line x1="26.0" y1="129.0" x2="42.0" y2="129.0" stroke="#888" stroke-width="1.2"/>
+  <line x1="52.0" y1="142.0" x2="52.0" y2="243.0" stroke="#888" stroke-width="1.2"/>
+  <line x1="52.0" y1="195.0" x2="68.0" y2="195.0" stroke="#888" stroke-width="1.2"/>
+  <line x1="52.0" y1="243.0" x2="68.0" y2="243.0" stroke="#888" stroke-width="1.2"/>
+  <line x1="15.0" y1="268.0" x2="870.0" y2="268.0" stroke="#bbb" stroke-width="1"/>
+  <text x="20.0" y="292" font-size="13">各行の判定 a ⊩ … は段階 rk で安定（性質 3 の 1）。¬ₘ の判定は段階 m + 1 で安定（第 7 章の性質 2）なので、</text>
+  <text x="20.0" y="314" font-size="13">上の 2 行では、外側の ¬₃ と ¬₁ から段階 4 と 2 が出て、rk の値と一致する。</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="380" viewBox="0 0 580 380" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="580" height="380" fill="#ffffff"/>
+  <line x1="320.0" y1="74.0" x2="180.0" y2="136.0" stroke="#555" stroke-width="1.3"/>
+  <line x1="320.0" y1="74.0" x2="460.0" y2="136.0" stroke="#555" stroke-width="1.3"/>
+  <line x1="180.0" y1="164.0" x2="110.0" y2="226.0" stroke="#555" stroke-width="1.3"/>
+  <line x1="180.0" y1="164.0" x2="250.0" y2="226.0" stroke="#555" stroke-width="1.3"/>
+  <line x1="460.0" y1="164.0" x2="460.0" y2="226.0" stroke="#555" stroke-width="1.3"/>
+  <rect x="286.0" y="46.0" width="68.0" height="28.0" rx="5" fill="#fff" stroke="#000" stroke-width="1"/>
+  <text x="320.0" y="65.0" font-size="13" text-anchor="middle" fill="#000">()</text>
+  <text x="362.0" y="58.0" font-size="11" text-anchor="start" fill="#000">rk = 2</text>
+  <text x="362.0" y="73.0" font-size="11" text-anchor="start" fill="#555">otp = 5</text>
+  <rect x="146.0" y="136.0" width="68.0" height="28.0" rx="5" fill="#fff" stroke="#000" stroke-width="1"/>
+  <text x="180.0" y="155.0" font-size="13" text-anchor="middle" fill="#000">(0)</text>
+  <text x="222.0" y="148.0" font-size="11" text-anchor="start" fill="#000">rk = 1</text>
+  <text x="222.0" y="163.0" font-size="11" text-anchor="start" fill="#555">otp = 2</text>
+  <rect x="426.0" y="136.0" width="68.0" height="28.0" rx="5" fill="#fff" stroke="#000" stroke-width="1"/>
+  <text x="460.0" y="155.0" font-size="13" text-anchor="middle" fill="#000">(1)</text>
+  <text x="502.0" y="148.0" font-size="11" text-anchor="start" fill="#000">rk = 1</text>
+  <text x="502.0" y="163.0" font-size="11" text-anchor="start" fill="#555">otp = 4</text>
+  <rect x="76.0" y="226.0" width="68.0" height="28.0" rx="5" fill="#fff" stroke="#000" stroke-width="1"/>
+  <text x="110.0" y="245.0" font-size="13" text-anchor="middle" fill="#000">(0, 2)</text>
+  <text x="152.0" y="238.0" font-size="11" text-anchor="start" fill="#000">rk = 0</text>
+  <text x="152.0" y="253.0" font-size="11" text-anchor="start" fill="#555">otp = 0</text>
+  <rect x="216.0" y="226.0" width="68.0" height="28.0" rx="5" fill="#fff" stroke="#000" stroke-width="1"/>
+  <text x="250.0" y="245.0" font-size="13" text-anchor="middle" fill="#000">(0, 5)</text>
+  <text x="292.0" y="238.0" font-size="11" text-anchor="start" fill="#000">rk = 0</text>
+  <text x="292.0" y="253.0" font-size="11" text-anchor="start" fill="#555">otp = 1</text>
+  <rect x="426.0" y="226.0" width="68.0" height="28.0" rx="5" fill="#fff" stroke="#000" stroke-width="1"/>
+  <text x="460.0" y="245.0" font-size="13" text-anchor="middle" fill="#000">(1, 3)</text>
+  <text x="502.0" y="238.0" font-size="11" text-anchor="start" fill="#000">rk = 0</text>
+  <text x="502.0" y="253.0" font-size="11" text-anchor="start" fill="#555">otp = 3</text>
+  <text x="20.0" y="310.0" font-size="12" text-anchor="start" fill="#555">KB 順序（左ほど小さい）</text>
+  <text x="40.0" y="338.0" font-size="13" text-anchor="middle" fill="#000">(0, 2)</text>
+  <text x="82.0" y="338.0" font-size="13" text-anchor="middle" fill="#000">&lt;</text>
+  <text x="125.0" y="338.0" font-size="13" text-anchor="middle" fill="#000">(0, 5)</text>
+  <text x="167.0" y="338.0" font-size="13" text-anchor="middle" fill="#000">&lt;</text>
+  <text x="210.0" y="338.0" font-size="13" text-anchor="middle" fill="#000">(0)</text>
+  <text x="252.0" y="338.0" font-size="13" text-anchor="middle" fill="#000">&lt;</text>
+  <text x="295.0" y="338.0" font-size="13" text-anchor="middle" fill="#000">(1, 3)</text>
+  <text x="337.0" y="338.0" font-size="13" text-anchor="middle" fill="#000">&lt;</text>
+  <text x="380.0" y="338.0" font-size="13" text-anchor="middle" fill="#000">(1)</text>
+  <text x="422.0" y="338.0" font-size="13" text-anchor="middle" fill="#000">&lt;</text>
+  <text x="465.0" y="338.0" font-size="13" text-anchor="middle" fill="#000">()</text>
+  <text x="20.0" y="368.0" font-size="11" text-anchor="start" fill="#555">rk：子を 1 手先とみなした順位　otp：その節点より KB 順序で小さい節点の数</text>
+</svg>

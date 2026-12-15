@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="374" viewBox="0 0 860 374" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="860" height="374" fill="#ffffff" />
+  <text x="20" y="24" font-size="13">C = {i ∈ ωⱽ : ∃x ∈ S key(p, x, i)} が空でない場合</text><text x="840" y="24" text-anchor="end" font-size="13">黒い点：S の要素</text><g stroke="#000" stroke-width="1.5">
+    <line x1="430" y1="57" x2="170" y2="118" />
+    <line x1="430" y1="57" x2="370" y2="118" />
+    <line x1="430" y1="57" x2="590" y2="118" />
+  </g>
+  <line x1="430" y1="57" x2="730" y2="110" stroke="#bbb" stroke-width="1.5" stroke-dasharray="5 4" />
+  <text x="392" y="90" text-anchor="end">i</text>
+  <text x="524" y="114">j</text>
+  
+  <polygon points="170,132 95,250 245,250" fill="#f4f4f4" stroke="#bbb" />
+  <polygon points="370,132 295,250 445,250" fill="#f4f4f4" stroke="#555" />
+  <polygon points="590,132 515,250 665,250" fill="#f4f4f4" stroke="#555" />
+  <text x="745" y="120" fill="#555">…</text>
+  
+  <g fill="#fff" stroke="#000" stroke-width="2">
+    <circle cx="430" cy="50" r="7" />
+    <circle cx="370" cy="125" r="7" />
+    <circle cx="590" cy="125" r="7" />
+  </g>
+  <circle cx="170" cy="125" r="7" fill="#fff" stroke="#888" stroke-width="2" />
+  <text x="444" y="46">p</text>
+  <text x="356" y="130" text-anchor="end">c</text>
+  
+  <ellipse cx="367" cy="212" rx="42" ry="34" fill="none" stroke="#000" stroke-dasharray="5 4" />
+  <text x="322" y="182" text-anchor="end">Sᵢ</text><g fill="#000">
+    <circle cx="358" cy="190" r="4" /><circle cx="390" cy="214" r="4" /><circle cx="350" cy="232" r="4" />
+    <circle cx="578" cy="196" r="4" /><circle cx="612" cy="226" r="4" />
+  </g>
+  <circle cx="350" cy="232" r="9" fill="none" stroke="#000" stroke-width="2" />
+  <text x="626" y="231">y</text>
+  
+  <g text-anchor="middle" font-size="13">
+    <text x="170" y="272" fill="#555">鍵が C に入らない子</text><text x="370" y="272">x（丸）：Sᵢ の最小元（帰納法の仮定）</text><text x="370" y="290">x は S の最小元でもある</text><text x="590" y="272">y ∈ S の鍵 j ∈ C</text></g>
+  
+  <text x="20" y="320" font-size="13">i：C の ∈ について極小な要素（正則性公理）。c：法則 3 の子。Sᵢ は c の錐に含まれる。</text><text x="20" y="342" font-size="13">法則 5：i ∈ j なら y</text><text x="154" y="342" text-anchor="end" font-size="13">&lt;</text><text x="154" y="346" font-size="10">KB</text><text x="173.5" y="342" font-size="13">x でない。</text><text x="20" y="364" font-size="13">法則 4：p の錐の要素 x について p</text><text x="241.5" y="364" text-anchor="end" font-size="13">&lt;</text><text x="241.5" y="368" font-size="10">KB</text><text x="261" y="364" font-size="13">x でない。</text></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="202" viewBox="0 0 750 202" font-family="'BIZ UDPGothic','Yu Gothic UI','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+  <rect x="0" y="0" width="750" height="202" fill="#ffffff"/>
+  <rect x="30.0" y="70.0" width="50.0" height="30.0" rx="0" fill="#fff" stroke="#000" stroke-width="1"/>
+  <text x="55.0" y="90.0" font-size="12" text-anchor="middle" fill="#000">T₀</text>
+  <rect x="80.0" y="70.0" width="150.0" height="30.0" rx="0" fill="#eee" stroke="#000" stroke-width="1"/>
+  <text x="155.0" y="90.0" font-size="12" text-anchor="middle" fill="#000">(T₁, &lt;KB)</text>
+  <line x1="188.0" y1="62.0" x2="188.0" y2="108.0" stroke="#000" stroke-width="1.5"/>
+  <text x="188.0" y="57.0" font-size="13" text-anchor="middle" fill="#000">ρ₁</text>
+  <rect x="230.0" y="70.0" width="210.0" height="30.0" rx="0" fill="#fff" stroke="#000" stroke-width="1"/>
+  <text x="335.0" y="90.0" font-size="12" text-anchor="middle" fill="#000">(T₂, &lt;KB)</text>
+  <line x1="381.2" y1="62.0" x2="381.2" y2="108.0" stroke="#000" stroke-width="1.5"/>
+  <text x="381.2" y="57.0" font-size="13" text-anchor="middle" fill="#000">ρ₂</text>
+  <rect x="440.0" y="70.0" width="240.0" height="30.0" rx="0" fill="#eee" stroke="#000" stroke-width="1"/>
+  <text x="560.0" y="90.0" font-size="12" text-anchor="middle" fill="#000">(T₃, &lt;KB)</text>
+  <line x1="612.8" y1="62.0" x2="612.8" y2="108.0" stroke="#000" stroke-width="1.5"/>
+  <text x="612.8" y="57.0" font-size="13" text-anchor="middle" fill="#000">ρ₃</text>
+  <text x="700.0" y="90.0" font-size="16" text-anchor="start" fill="#000">…</text>
+  <text x="30.0" y="57.0" font-size="13" text-anchor="start" fill="#000">ρ₀ = 0</text>
+  <line x1="30.0" y1="120.0" x2="720.0" y2="120.0" stroke="#555" stroke-width="1"/>
+  <line x1="30.0" y1="114.0" x2="30.0" y2="126.0" stroke="#555" stroke-width="1"/>
+  <text x="375.0" y="142.0" font-size="13" text-anchor="middle" fill="#000">‖Dots‖ = Σₙ otp(Tₙ, &lt;KB)：水準の小さい順に並べた順序和</text>
+  <text x="30.0" y="170.0" font-size="12" text-anchor="start" fill="#555">各区間の中で、ρₙ は区間の長さ otp(Tₙ, &lt;KB) より小さい（系 3）。T₀ は空の列だけからなる。</text>
+  <text x="30.0" y="190.0" font-size="12" text-anchor="start" fill="#555">区間の長さと ρₙ の位置は模式的に描いた。</text>
+</svg>
