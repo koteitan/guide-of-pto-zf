@@ -153,7 +153,7 @@ $`\simeq`$ と $`\tilde\varepsilon`$ は、$`(\mathcal V, \varepsilon)`$ の一�
 | 等号の公理 | 補題 4 の 1 |
 | 外延性 | 補題 4 の 3 |
 | 空集合、対、和集合 | 定理 1 の 1、2、3 |
-| 冪集合 | 生の冪集合で $`P`$ を取り、$`\tilde\varepsilon`$ で $`X`$ に含まれる要素を分出する。部分集合 $`Z`$ について、$`\{U \mathrel{\varepsilon} X : U \mathrel{\tilde\varepsilon} Z\}`$ の写しを取ると、外延性で $`Z \simeq`$ 写し |
+| 冪集合 | 生の冪集合で $`P`$ を取り、$`\tilde\varepsilon`$ で $`X`$ に含まれる要素を分出する。部分集合 $`Z`$ について、$`\{U \mathrel{\varepsilon} X : U \mathrel{\tilde\varepsilon} Z\}`$ のコピーを取ると、外延性で $`Z \simeq`$ コピー |
 | 無限 | §9.4 の補題 8 |
 | 正則性 | $`X`$ の推移的な包の中で $`\{Y : Y \mathrel{\tilde\varepsilon} X\}`$ を分出し、生の正則性を使う |
 | 分出 | 生の分出。論理式は $`\simeq`$ で不変なものに読み替える |

@@ -247,7 +247,7 @@ def fold_figure(n, hist, fname, title):
     s.line(xs[0] - 15, ybase + 52, xs[mm - 1] + 15, ybase + 52, stroke='#555', sw=1)
     s.text((xs[0] + xs[mm - 1]) / 2, ybase + 67, 'r の点', size=12, anchor='middle', fill='#555')
     s.line(xs[mm] - 15, ybase + 52, xs[len(xs) - 1] + 15, ybase + 52, stroke='#555', sw=1)
-    s.text((xs[mm] + xs[len(xs) - 1]) / 2, ybase + 67, 'p の写し（位置 ' + str(mm) + ' から）', size=12, anchor='middle', fill='#555')
+    s.text((xs[mm] + xs[len(xs) - 1]) / 2, ybase + 67, 'p のコピー（位置 ' + str(mm) + ' から）', size=12, anchor='middle', fill='#555')
     arrows = sorted(cover(r['prec'])) + [(mm + u, mm + v) for (u, v) in sorted(cover(p['prec']))]
     st = {}
     for e in sorted(Br):

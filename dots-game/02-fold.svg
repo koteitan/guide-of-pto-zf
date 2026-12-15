@@ -48,7 +48,7 @@
   <line x1="50.0" y1="573.0" x2="266.0" y2="573.0" stroke="#555" stroke-width="1"/>
   <text x="158.0" y="588.0" font-size="12" text-anchor="middle" fill="#555">r の点</text>
   <line x1="338.0" y1="573.0" x2="616.0" y2="573.0" stroke="#555" stroke-width="1"/>
-  <text x="477.0" y="588.0" font-size="12" text-anchor="middle" fill="#555">p の写し（位置 4 から）</text>
+  <text x="477.0" y="588.0" font-size="12" text-anchor="middle" fill="#555">p のコピー（位置 4 から）</text>
   <path d="M 75.7 523.6 Q 209.0 555.6 342.3 523.6" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="5 4"/>
   <path d="M 261.7 483.6 Q 395.0 515.6 528.3 483.6" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="5 4"/>
   <line x1="75.8" y1="518.7" x2="240.2" y2="483.3" stroke="#000" stroke-width="1.5"/>

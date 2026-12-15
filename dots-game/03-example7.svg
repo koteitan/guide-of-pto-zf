@@ -32,7 +32,7 @@
   <line x1="50.0" y1="425.0" x2="142.0" y2="425.0" stroke="#555" stroke-width="1"/>
   <text x="96.0" y="440.0" font-size="12" text-anchor="middle" fill="#555">r の点</text>
   <line x1="214.0" y1="425.0" x2="368.0" y2="425.0" stroke="#555" stroke-width="1"/>
-  <text x="291.0" y="440.0" font-size="12" text-anchor="middle" fill="#555">p の写し（位置 2 から）</text>
+  <text x="291.0" y="440.0" font-size="12" text-anchor="middle" fill="#555">p のコピー（位置 2 から）</text>
   <path d="M 75.7 375.6 Q 147.0 392.7 218.3 375.6" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="5 4"/>
   <line x1="74.2" y1="367.0" x2="117.8" y2="339.0" stroke="#000" stroke-width="1.5"/>
   <polygon points="117.8,339.0 112.4,347.2 108.0,340.4" fill="#000"/>
